@@ -1,0 +1,11 @@
+[+] Headers:
+   - Server: Apache
+   - X-Powered-By: PHP/7.4
+
+[+] XSS kontrolü:
+   - XSS izi yok
+
+[+] SQL Injection kontrolü:
+   - SQLi izi yok
+
+Tamamlandı.
